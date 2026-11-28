@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T22:51:54.313067+00:00",
+  "updated_at": "2026-11-28T21:52:02.340426+00:00",
   "stage": "能源瓶颈期",
   "summary": "AI资本开支仍在扩张，市场主线从芯片向电力、电网、核电和数据中心能源约束扩散。",
   "capex": [
@@ -221,9 +221,9 @@
     },
     {
       "date": "2026-11-27",
-      "compute_basket": 80.31,
-      "energy_basket": 90.44,
-      "grid_basket": 82.67
+      "compute_basket": 80.28,
+      "energy_basket": 90.42,
+      "grid_basket": 82.59
     }
   ],
   "watchlist": [
