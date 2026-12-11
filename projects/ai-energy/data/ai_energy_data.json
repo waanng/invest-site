@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:11:30.267277+00:00",
+  "updated_at": "2026-12-11T07:15:15.025389+00:00",
   "stage": "能源瓶颈期",
   "summary": "AI资本开支仍在扩张，市场主线从芯片向电力、电网、核电和数据中心能源约束扩散。",
   "capex": [
@@ -118,112 +118,112 @@
   ],
   "market": [
     {
-      "date": "2026-11-13",
-      "compute_basket": 88.02,
-      "energy_basket": 101.23,
-      "grid_basket": 83.58
-    },
-    {
       "date": "2026-11-16",
-      "compute_basket": 83.48,
-      "energy_basket": 100.31,
-      "grid_basket": 80.67
+      "compute_basket": 83.92,
+      "energy_basket": 101.78,
+      "grid_basket": 80.48
     },
     {
       "date": "2026-11-17",
-      "compute_basket": 83.81,
-      "energy_basket": 98.52,
-      "grid_basket": 81.28
+      "compute_basket": 84.25,
+      "energy_basket": 99.97,
+      "grid_basket": 81.09
     },
     {
       "date": "2026-11-18",
-      "compute_basket": 85.39,
-      "energy_basket": 97.33,
-      "grid_basket": 81.37
+      "compute_basket": 85.89,
+      "energy_basket": 98.76,
+      "grid_basket": 81.18
     },
     {
       "date": "2026-11-19",
-      "compute_basket": 82.5,
-      "energy_basket": 95.73,
-      "grid_basket": 79.66
+      "compute_basket": 82.92,
+      "energy_basket": 97.13,
+      "grid_basket": 79.48
     },
     {
       "date": "2026-11-20",
-      "compute_basket": 72.27,
-      "energy_basket": 93.03,
-      "grid_basket": 75.52
+      "compute_basket": 72.62,
+      "energy_basket": 94.41,
+      "grid_basket": 75.34
     },
     {
       "date": "2026-11-23",
-      "compute_basket": 81.11,
-      "energy_basket": 95.5,
-      "grid_basket": 81.4
+      "compute_basket": 81.41,
+      "energy_basket": 96.9,
+      "grid_basket": 81.21
     },
     {
       "date": "2026-11-24",
-      "compute_basket": 75.33,
-      "energy_basket": 94.92,
-      "grid_basket": 78.52
+      "compute_basket": 75.57,
+      "energy_basket": 96.31,
+      "grid_basket": 78.34
     },
     {
       "date": "2026-11-25",
-      "compute_basket": 74.07,
-      "energy_basket": 94.73,
-      "grid_basket": 77.79
+      "compute_basket": 74.32,
+      "energy_basket": 96.12,
+      "grid_basket": 77.59
     },
     {
       "date": "2026-11-27",
-      "compute_basket": 77.42,
-      "energy_basket": 95.33,
-      "grid_basket": 79.59
+      "compute_basket": 77.69,
+      "energy_basket": 96.74,
+      "grid_basket": 79.39
     },
     {
       "date": "2026-11-30",
-      "compute_basket": 79.58,
-      "energy_basket": 96.16,
-      "grid_basket": 81.5
+      "compute_basket": 79.83,
+      "energy_basket": 97.59,
+      "grid_basket": 81.31
     },
     {
       "date": "2026-12-01",
-      "compute_basket": 84.67,
-      "energy_basket": 98.38,
-      "grid_basket": 85.55
+      "compute_basket": 84.97,
+      "energy_basket": 99.84,
+      "grid_basket": 85.36
     },
     {
       "date": "2026-12-02",
-      "compute_basket": 84.41,
-      "energy_basket": 100.26,
-      "grid_basket": 86.73
+      "compute_basket": 84.71,
+      "energy_basket": 101.74,
+      "grid_basket": 86.55
     },
     {
       "date": "2026-12-03",
-      "compute_basket": 86.8,
-      "energy_basket": 100.17,
-      "grid_basket": 87.91
+      "compute_basket": 87.19,
+      "energy_basket": 101.64,
+      "grid_basket": 87.73
     },
     {
       "date": "2026-12-04",
-      "compute_basket": 81.45,
-      "energy_basket": 98.28,
-      "grid_basket": 84.56
+      "compute_basket": 81.77,
+      "energy_basket": 99.73,
+      "grid_basket": 84.39
     },
     {
       "date": "2026-12-07",
-      "compute_basket": 78.1,
-      "energy_basket": 97.58,
-      "grid_basket": 81.29
+      "compute_basket": 78.38,
+      "energy_basket": 99.03,
+      "grid_basket": 81.11
     },
     {
       "date": "2026-12-08",
-      "compute_basket": 78.3,
-      "energy_basket": 97.09,
-      "grid_basket": 81.27
+      "compute_basket": 78.56,
+      "energy_basket": 98.53,
+      "grid_basket": 81.08
     },
     {
       "date": "2026-12-09",
-      "compute_basket": 80.18,
-      "energy_basket": 98.04,
-      "grid_basket": 82.73
+      "compute_basket": 80.48,
+      "energy_basket": 99.49,
+      "grid_basket": 82.54
+    },
+    {
+      "date": "2026-12-10",
+      "compute_basket": 77.12,
+      "energy_basket": 96.71,
+      "grid_basket": 78.03
     }
   ],
   "watchlist": [
@@ -296,7 +296,7 @@
     "capex_growth": 117.9,
     "nvda_dc_growth": 73.0,
     "power_demand_growth": 47.4,
-    "energy_bottleneck": 78.0,
+    "energy_bottleneck": 79.0,
     "valuation_heat": 72
   },
   "data_sources": {
