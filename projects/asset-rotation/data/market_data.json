@@ -2927,5 +2927,17 @@
     "hs300_change_pct": -0.16,
     "copper_price": 14507.9736,
     "updated_at": "2026-12-10T04:55:06.565193"
+  },
+  {
+    "date": "2026-12-11",
+    "bond_yield_30y": 1.2196,
+    "gold_price_usd": 3381.4,
+    "gold_change_pct": -4.13,
+    "usdcny": 7.2,
+    "gold_price_cny": 782.74,
+    "hs300_price": 3988.96,
+    "hs300_change_pct": -0.17,
+    "copper_price": 14507.9736,
+    "updated_at": "2026-12-11T06:58:10.682498"
   }
 ]
