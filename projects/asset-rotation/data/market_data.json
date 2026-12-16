@@ -2990,14 +2990,14 @@
   },
   {
     "date": "2026-12-16",
-    "bond_yield_30y": 1.2215,
-    "gold_price_usd": 3391.3,
-    "gold_change_pct": 1.12,
+    "bond_yield_30y": null,
+    "gold_price_usd": 3350.9,
+    "gold_change_pct": -1.19,
     "usdcny": 7.2,
-    "gold_price_cny": 785.04,
-    "hs300_price": 3994.4,
-    "hs300_change_pct": -0.47,
+    "gold_price_cny": 775.68,
+    "hs300_price": null,
+    "hs300_change_pct": null,
     "copper_price": 14507.9736,
-    "updated_at": "2026-12-16T06:54:40.444029"
+    "updated_at": "2026-12-16T22:04:29.599909"
   }
 ]
