@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
-  "stock_bond_ratio": 7.12,
-  "gold_copper_ratio": 557.17,
-  "bond_yield": 1.2161,
-  "calculation_time": "2026-12-21T21:57:13.931685"
+  "date": "2026-12-22",
+  "stock_bond_ratio": 5.83,
+  "gold_copper_ratio": null,
+  "bond_yield": 2.5,
+  "calculation_time": "2026-12-22T20:14:29.916580"
 }
