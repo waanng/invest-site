@@ -1708,5 +1708,14 @@
     "gold_change_pct": 0.49,
     "gvz": 25.59,
     "gvz_change_pct": -5.08
+  },
+  {
+    "updated_at": "2026-12-25T19:24:59.081678",
+    "source": "alphavantage+yahoo",
+    "date": "2026-12-24",
+    "gold_price": 3324.4,
+    "gold_change_pct": 0.34,
+    "gvz": 25.59,
+    "gvz_change_pct": -5.08
   }
 ]
