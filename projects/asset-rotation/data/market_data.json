@@ -3143,5 +3143,17 @@
     "hs300_change_pct": null,
     "copper_price": 13108.5581,
     "updated_at": "2026-12-28T23:40:42.379517"
+  },
+  {
+    "date": "2026-12-29",
+    "bond_yield_30y": null,
+    "gold_price_usd": 3290.2,
+    "gold_change_pct": -1.03,
+    "usdcny": 7.2,
+    "gold_price_cny": 761.63,
+    "hs300_price": null,
+    "hs300_change_pct": null,
+    "copper_price": 13108.5581,
+    "updated_at": "2026-12-29T21:04:37.419859"
   }
 ]
